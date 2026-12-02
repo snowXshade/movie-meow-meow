@@ -5,7 +5,7 @@ A responsive movie discovery app built with React, React Router, and the TMDB AP
 ## Getting started
 
 1. Install dependencies with `npm install`.
-2. Copy `.env.example` to `.env` and add a TMDB API key to `VITE_TMDB_API_KEY`.
+2. Add a TMDB API key to `VITE_TMDB_API_KEY`.
 3. Run `npm run dev`.
 
 The app includes a small local demo catalog and remains usable without an API key. Add a TMDB key to load live movie, cast, and video data.
